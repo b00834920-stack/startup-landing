@@ -1,0 +1,68 @@
+/* 1. IMPORT ELEGANT FONTS */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400..700;1,400..700&display=swap");
+
+/* 2. IMPORT COMPONENT STYLES */
+@import url("components/avatar.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+/* 3. BUSINESS BRAND IDENTITY STYLES */
+body {
+    font-family: 'Inter', sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #2b2927;            /* Warm charcoal text */
+    background-color: #faf8f5; /* Premium off-white linen */
+    margin: 0;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+    color: #1a1817;
+    margin-top: 0;
+}
+
+/* Section Typography Rules */
+.section-title {
+    font-size: 40px;
+    margin-top: 80px;
+    margin-bottom: 8px;
+}
+
+.section-subtitle {
+    font-size: 18px;
+    color: #6e6a66;
+    max-width: 580px;
+    margin: 0 auto 40px auto;
+}
+
+/* 4. MASTER COMPONENT TRACKER */
+.container {
+    max-width: 900px; /* Slightly widened to provide luxury breathing room */
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* 5. CONSULTATION FORM CONTAINER */
+.form-wrapper {
+    margin: 100px 0;
+    background: #ffffff;
+    padding: 60px 40px;
+    border-radius: 12px;
+    box-shadow: 0px 10px 40px rgba(43, 41, 39, 0.04);
+    border: 1px solid #edeae6;
+}
+
+.form-wrapper h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.form-wrapper p {
+    color: #6e6a66;
+    max-width: 620px;
+    margin: 0 auto 40px auto;
+}

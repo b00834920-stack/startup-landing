@@ -1,0 +1,21 @@
+/* Premium Terracotta Call-to-Action */
+.btn-primary {
+    background-color: #c86b45; /* Soft earth terracotta */
+    color: #ffffff !important;
+    padding: 18px 40px;
+    border-radius: 30px; /* Inviting pill shape */
+    display: inline-block;
+    margin-top: 25px;
+    font-family: 'Inter', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    letter-spacing: 0.5px;
+    box-shadow: 0 5px 15px rgba(200, 107, 69, 0.25);
+    transition: all 0.3s cubic-bezier(0.215, 0.610, 0.355, 1);
+}
+
+.btn-primary:hover {
+    background-color: #b05733;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 22px rgba(200, 107, 69, 0.35);
+}

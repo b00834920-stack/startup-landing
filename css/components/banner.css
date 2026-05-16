@@ -1,0 +1,26 @@
+/* Business Introduction Header Banner */
+.banner {
+    padding: 180px 0;
+    background-size: cover;
+    background-position: center;
+    /* Soft aesthetic sepia-charcoal gradient filter ensures white text pops beautifully */
+    background-image: linear-gradient(rgba(31, 28, 26, 0.7), rgba(43, 38, 35, 0.5)), url('../../images/host-bg.jpg');
+}
+
+.banner h1 {
+    color: #ffffff;
+    font-size: 58px;
+    line-height: 1.25;
+    margin-bottom: 24px;
+}
+
+.banner h2 {
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 1.65;
+    opacity: 0.95;
+    max-width: 680px;
+    margin: 0 auto;
+}
